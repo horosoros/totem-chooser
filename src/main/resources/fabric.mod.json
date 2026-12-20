@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "totemchooser",
+	"version": "${version}",
+	"name": "Totem Chooser",
+	"description": "Choose the look of your Totem of Undying from a menu (client-side only).",
+	"authors": ["You"],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["com.totemchooser.TotemChooserClient"]
+	},
+	"mixins": ["totemchooser.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

@@ -1,0 +1,9 @@
+{
+	"required": true,
+	"package": "com.totemchooser.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": ["ItemModelManagerMixin"],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

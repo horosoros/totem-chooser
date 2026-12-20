@@ -1,0 +1,13 @@
+# one totem per line: id size
+ghoul 16
+scottish_fold_cat 128
+blue_eyes 16
+cobweb 64
+ender 16
+golden_green 16
+gray_dark_eyes 16
+ice_eyes 16
+mauve 16
+pink 16
+stone_cross 64
+violet_eyes 16
